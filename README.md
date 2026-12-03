@@ -96,7 +96,39 @@ account management and administrator modules of SPMaster.
 
 ## System Screenshots
 
-Screenshots and system demonstrations will be added to showcase the main functionalities of the application.
+The following screenshots showcase the modules
+I was responsible for developing.
+
+### User Authentication and Account Management
+
+#### Login Page
+![Login Page](screenshots/login.png)
+
+#### Sign-up Page
+![Sign-up Page](screenshots/signup.png)
+
+#### Forgot Password
+![Forgot Password](screenshots/forgot-password.png)
+
+#### User Profile
+![User Profile](screenshots/profile.png)
+
+### Administrator Module
+
+#### Admin Dashboard
+![Admin Dashboard](screenshots/admin-dashboard.png)
+
+#### User Management
+![User Management](screenshots/user-management.png)
+
+#### Content Audit
+![Content Audit](screenshots/content-audit.png)
+
+#### Feedback Management
+![Feedback Management](screenshots/feedback.png)
+
+#### Reports
+![Reports](screenshots/reports.png)
 
 ## Learning Outcomes
 
